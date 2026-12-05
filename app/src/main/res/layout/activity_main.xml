@@ -16,6 +16,23 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Résumer" />
+    <Button
+        android:id="@+id/btnCopy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Copier" />
+
+    <Button
+        android:id="@+id/btnShare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Partager" />
+
+    <Button
+        android:id="@+id/btnHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Historique" />
 
     <ScrollView
         android:layout_width="match_parent"
